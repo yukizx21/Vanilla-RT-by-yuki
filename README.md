@@ -1,32 +1,31 @@
-Vanilla RT by Yuki
+# Vanilla RT by Yuki
 
-Advanced Ray Tracing Shader for Minecraft Bedrock and Java
+**Advanced Ray Tracing Shader for Minecraft Bedrock and Java**
 
 A real-time rendering project using voxel-based lighting and advanced ray tracing techniques.
 
-Screenshots
+---
 
-Vanilla RT Showcase
+## Screenshots
 
-"Vanilla RT" (screen-20261217-192550_exported_15984.jpg)
+### Vanilla RT Showcase
+![Vanilla RT](screen-20261217-192550_exported_15984.jpg)
 
-Emissive Lighting
+### Emissive Lighting
+![Emissive Lighting](Screenshot_20261216-214527.LeviLauncher.png)
 
-"Emissive Lighting" (Screenshot_20261216-214527.LeviLauncher.png)
+### Entity Lighting
+![Entity Lighting](Screenshot_20261216-210037.Moto%20App%20Launcher.png)
 
-Entity Lighting
+### Dynamic Lighting
+![Dynamic Lighting](Screenshot_20261216-210009.Moto%20App%20Launcher.png)
 
-"Entity Lighting" (Screenshot_20261216-210037.Moto App Launcher.png)
+### More Screenshots
+![Showcase](Screenshot_20261217-130546.Fotos.png)
 
-Dynamic Lighting
+---
 
-"Dynamic Lighting" (Screenshot_20261216-210009.Moto App Launcher.png)
-
-More Screenshots
-
-"Showcase" (Screenshot_20261217-130546.Fotos.png)
-
-Features
+## Features
 
 - Voxel-based Ray Tracing
 - Path Tracing
@@ -36,6 +35,6 @@ Features
 - Water Refraction
 - Multiple Light Sources
 
-Developer
+## Developer
 
-Created by "@yukizx21" (https://github.com/yukizx21)
+Created by [@yukizx21](https://github.com/yukizx21)
